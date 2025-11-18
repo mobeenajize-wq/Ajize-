@@ -1,0 +1,2 @@
+# Ajize-
+Never give up 
